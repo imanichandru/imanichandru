@@ -1,4 +1,4 @@
-[![Manikandan — RTL design, design verification and FPGA. Open my interactive portfolio.](assets/cover.svg)](https://imanichandru.github.io/)
+[![Manikandan — RTL design, design verification and FPGA. Open my interactive portfolio.](assets/waveform.svg)](https://imanichandru.github.io/)
 
 I build memory controllers and bus interfaces in Verilog and SystemVerilog. I use simulation to find out what happens when clocks drift, data changes or memory returns the wrong word.
 
@@ -16,7 +16,7 @@ I build memory controllers and bus interfaces in Verilog and SystemVerilog. I us
 
 ## Inspect a DDR3 memory fault
 
-My [Avalon-MM tester](https://github.com/imanichandru/Projects/tree/main/fpga/max10/06_ddr3) checks 4,096 words under variable wait states. Expand a run below or [compare the bit patterns in the interactive demo](https://imanichandru.github.io/#demo).
+My [Avalon-MM tester](https://github.com/imanichandru/Projects/tree/main/fpga/max10/06_ddr3) checks 4,096 words under variable wait states. Expand a run below or [compare the bit patterns in the interactive demo](https://imanichandru.github.io/).
 
 <details>
 <summary><strong>One corrupted word</strong> · Which bit changed?</summary>
