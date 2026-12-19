@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 183" role="img">
+<title>APB verification with UVM — 2 runs · 10 matches per run</title>
+<rect width="504" height="183" rx="17" fill="#102b3d"/>
+<path d="M453 47l18-18m-18 0h18v18" stroke="#a3ceff" fill="none" stroke-width="3"/>
+<text x="26" y="43" font-family="Consolas,monospace" font-size="19" fill="#a3ceff" letter-spacing="1.2">DV   /   SYSTEMVERILOG</text>
+<text x="25" y="94" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.8" fill="#f6faff">APB verification with UVM</text>
+<path d="M26 118H478" stroke="#345467" stroke-width="1.4"/>
+<text x="26" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#c5dce8">2 runs · 10 matches per run</text></svg>

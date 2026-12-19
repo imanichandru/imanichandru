@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 183" role="img">
+<title>DDR3 controller &amp; PHY — 64 read positions · 0 model violations</title>
+<rect width="504" height="183" rx="17" fill="#102b3d"/>
+<path d="M453 47l18-18m-18 0h18v18" stroke="#82ebc7" fill="none" stroke-width="3"/>
+<text x="26" y="43" font-family="Consolas,monospace" font-size="19" fill="#82ebc7" letter-spacing="1.2">FPGA   /   MAX 10</text>
+<text x="25" y="94" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.8" fill="#f6faff">DDR3 controller &amp; PHY</text>
+<path d="M26 118H478" stroke="#345467" stroke-width="1.4"/>
+<text x="26" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#c5dce8">64 read positions · 0 model violations</text></svg>
